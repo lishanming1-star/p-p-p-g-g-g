@@ -1,5 +1,5 @@
 proxies:
-- name: 10|🇬🇧 英国|@ripaojiedian
+- name: 11|🇬🇧 英国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb002.fjolskylduoryggisverndar.com
@@ -7,7 +7,7 @@ proxies:
   sni: gb002.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 10|🇬🇧 英国2|@ripaojiedian
+- name: 11|🇬🇧 英国2|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb011.fjolskylduoryggisverndar.com
@@ -15,7 +15,7 @@ proxies:
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 12|GB_speednode_0008
+- name: 13|GB_speednode_0008
   port: 443
   server: 212.102.63.31
   skip-cert-verify: true
