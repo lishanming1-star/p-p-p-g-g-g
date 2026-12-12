@@ -1,15 +1,7 @@
 proxies:
-- name: 8|🇸SG-@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.179.83.132
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 10,11|新加坡|@ripaojiedian
+  name: 11,12|新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -24,7 +16,7 @@ proxies:
   udp: true
   uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
 - auth: WYkP20f6ry2XbFsvQV1T4PPR
-  name: 10,11|新加坡2|@ripaojiedian
+  name: 11,12|新加坡2|@ripaojiedian
   password: WYkP20f6ry2XbFsvQV1T4PPR
   port: 50000
   server: 13.214.136.57
