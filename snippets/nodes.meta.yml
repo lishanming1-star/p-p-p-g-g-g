@@ -78,6 +78,14 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
+- name: 9|@VPsave
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  port: 8443
+  server: 47.89.232.46
+  skip-cert-verify: true
+  sni: hysteria2.local
+  tls: false
+  type: hysteria2
 - name: 9|Telegram:@v2rayng3
   obfs: salamander
   obfs-password: uw9b2qq5rx
@@ -252,6 +260,14 @@ proxies:
   tls: false
   type: hysteria2
 - name: '9|@OutlineReleasedKey #5'
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: 31.58.118.183
+  skip-cert-verify: false
+  sni: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- name: '9|@OutlineReleasedKey #6'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -261,19 +277,29 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '9|@OutlineReleasedKey #6'
+  name: '9|@OutlineReleasedKey #7'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #7'
+- name: '9|@OutlineReleasedKey #8'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   skip-cert-verify: true
   sni: app.streamru30.net
+  tls: false
+  type: hysteria2
+- fingerprint: chrome
+  name: 9|🇮🇷IR-@VPNine1
+  obfs: salamander
+  obfs-password: 5P1G9AdY6Jx8giZJCuS4w_gV
+  password: ibR6Hl6XRWQD2UUytaY5jzGZg6A_mYHA
+  port: 443
+  server: vip.black-tuunel.shop
+  sni: vip.black-tuunel.shop
   tls: false
   type: hysteria2
 - name: '9|@confiig_hub #1'
